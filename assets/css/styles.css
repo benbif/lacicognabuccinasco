@@ -1,0 +1,56 @@
+:root { --brand:#0d6efd; } .hero{background:linear-gradient(180deg,rgba(13,110,253,.06),rgba(13,110,253,.02));} .card-cta{transition:transform .08s} .card-cta:hover{transform:translateY(-2px);}
+
+/* Hero image */
+.img-cover{width:100%;height:100%;object-fit:cover;}
+.hero-figure figcaption{background:#fff;border-top:1px solid #e9ecef;}
+
+/* Giorni occupati (da booking feed) */
+.flatpickr-day.occupied,
+.flatpickr-day.occupied:hover {
+  background: #dc3545;
+  border-color: #dc3545;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 1; /* prevale sul grigio default dei disabled */
+}
+@media (min-width: 992px){
+  .navbar .dropdown-menu{ min-width: 16rem; }
+}
+.card { border-radius: 1rem; }
+.hero-banner {
+  margin-bottom: 2rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+  height: 100%;
+}
+
+/* Altezza più ampia per schermi grandi */
+@media (min-width: 992px) {
+  .hero-banner .ratio-lg-21x9 {
+    aspect-ratio: 21/9;
+  }
+}
+
+/* Altezza più contenuta su mobile */
+@media (max-width: 768px) {
+  .hero-banner .ratio {
+    aspect-ratio: 4/3;
+  }
+  .hero-banner h1 {
+    font-size: 1.8rem;
+  }
+  .hero-banner p {
+    font-size: 1rem;
+  }
+}
+.navbar .badge {
+  font-size: 0.7rem;
+  padding: 0.25em 0.5em;
+}
+.dropdown-menu .dropdown-item:hover {
+  background-color: #f1f5ff;
+}
